@@ -1,0 +1,63 @@
+{
+  "slug": "how-to-calculate-curtain-yardage",
+  "type": "informational",
+  "cluster": "yardage-measurements",
+  "title": "How to Calculate Curtain Yardage: Step-by-Step Formula in Inches & Yards",
+  "metaDescription": "Learn how to calculate exact curtain yardage in US inches and yards, including fullness ratios, top header and bottom hem allowances, and pattern repeats.",
+  "primaryKeyword": "how to calculate curtain yardage",
+  "excerpt": "Master the exact US workroom formula to calculate curtain fabric yardage from your rod width, finished drop, bolt width, fullness ratio, hems, and vertical pattern repeat.",
+  "image": "/images/articles/how-to-calculate-curtain-yardage.webp",
+  "imageAlt": "Tailor measuring natural linen drapery fabric on a sunlit cutting table with a 120-inch fiberglass tape measure",
+  "readMinutes": 6,
+  "updatedAt": "2026-12-05",
+  "targetTransactionalSlug": "best-120-inch-measuring-tape-for-curtains",
+  "amazonProductFocus": "120-inch tailor tape",
+  "sections": [
+    {
+      "heading": "The Core Curtain Yardage Formula (Inches to Yards)",
+      "paragraphs": [
+        "Calculating curtain yardage accurately comes down to two separate numbers: how many fabric widths (panels) you need across the rod, and how many vertical inches each panel requires from cut edge to cut edge. Guessing either number is the #1 reason DIYers end up 1.5 yards short—or stuck with mismatched dye lots.",
+        "In the United States, standard drapery fabric is sold on 54-inch-wide bolts, while quilting cotton is 45 inches wide and wide-width sheers run 108 to 118 inches. Always subtract 3 inches per panel for double-turned 0.75-inch side hems (leaving 51 inches of usable width on a 54-inch bolt)."
+      ],
+      "callout": "Quick Formula: Panels = CEILING((Rod Width × Fullness) ÷ Usable Fabric Width). Cut Length = Finished Length + Top Header (5\") + Bottom Hem (8\"). Total Yards = (Panels × Cut Length) ÷ 36.",
+      "table": {
+        "headers": ["Rod Width", "Fullness (2x)", "54\" Bolt Panels", "84\" Drop Yards", "96\" Drop Yards"],
+        "rows": [
+          ["48\"", "96\"", "2 panels", "5.50 yds", "6.25 yds"],
+          ["72\"", "144\"", "3 panels", "8.25 yds", "9.25 yds"],
+          ["96\"", "192\"", "4 panels", "11.00 yds", "12.25 yds"],
+          ["120\"", "240\"", "5 panels", "13.75 yds", "15.25 yds"]
+        ]
+      }
+    },
+    {
+      "heading": "Accounting for Hems, Headers, and Vertical Pattern Repeats",
+      "paragraphs": [
+        "Never measure only the finished curtain length. A crisp workroom panel needs 4 to 6 inches at the top for 4-inch crinoline buckram or pleater tape, plus 6 to 8 inches at the bottom for a double-fold 3-inch or 4-inch weighted hem. That adds 12 to 14 inches to every single panel cut.",
+        "If your fabric has a floral, medallion, or horizontal stripe motif, check the bolt tag for the Vertical Repeat in inches. Divide your base cut length by the pattern repeat and round UP to the next whole number so every panel starts at the exact same motif height."
+      ],
+      "bullets": [
+        "Solid fabric 96\" finished length: 96\" + 5\" top + 8\" bottom = 109\" cut length (3.03 yards per panel).",
+        "Same 96\" panel with a 13.5\" vertical repeat: 109\" ÷ 13.5\" = 8.07 → round up to 9 repeats = 121.5\" cut length (3.38 yards per panel).",
+        "Blackout lining is cut 2 inches shorter than the face fabric and never needs pattern-repeat rounding."
+      ]
+    },
+    {
+      "heading": "Step-by-Step Walkthrough with a 120-Inch Tape Measure",
+      "paragraphs": [
+        "Standard 60-inch dressmaker tapes force you to stop and mark mid-drop on 84-inch to 108-inch curtains, introducing 1/2-inch cumulative errors. Use a 120-inch (10-foot) fiberglass tape to measure from the bottom of your curtain ring eyelet straight to the floor in one continuous pull.",
+        "Once you have your rod width, drop length, and fabric price per yard, plug them into our Curtain Yardage & Cost Calculator on the homepage to compare unlined vs. 3-pass blackout-lined totals."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I round curtain yardage up to the nearest quarter or half yard?",
+      "a": "Always round up to at least the next 0.25 yard—and by 0.50 yard if you plan to pre-wash 100% linen or cotton before hemming."
+    },
+    {
+      "q": "How do I calculate yardage if I need an odd number of fabric widths?",
+      "a": "If your math calls for 3 panels on a pair of curtains, cut one width in half lengthwise (27\" each) and join one half-width to each full 54\" panel so both sides of the window match."
+    }
+  ]
+}
