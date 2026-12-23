@@ -3,7 +3,7 @@ import path from "node:path";
 
 export const SITE_NAME = "CurtainYardage.com";
 export const SITE_URL = "https://curtainyardage.com";
-export const OWNER_NAME = "CARLOS LINGAN BORJA";
+export const OWNER_NAME = "CARLOS EDEN LINGAN BORJA";
 export const OWNER_LOCATION = "Lima, Peru";
 export const OWNER_EMAIL = "info@charlielingan.com";
 

@@ -44,7 +44,14 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-6 text-[11px] text-white/55">
           <p>
-            © {new Date().getFullYear()} curtainyardage.com · Owned and operated by CARLOS LINGAN BORJA (Lima, Peru) · info@charlielingan.com
+            © {new Date().getFullYear()} curtainyardage.com · This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-cygold underline underline-offset-4 transition hover:text-white"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . · Lima, Peru · info@charlielingan.com
           </p>
           <p>100% English US Custom Drapery Guide</p>
         </div>

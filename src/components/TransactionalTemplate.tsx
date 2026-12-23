@@ -44,7 +44,7 @@ export default function TransactionalTemplate({ article }: { article: ArticleDat
         description: article.metaDescription,
         image: `${SITE_URL}${article.image}`,
         dateModified: article.updatedAt,
-        author: { "@type": "Person", name: "Carlos Lingan Borja" },
+        author: { "@type": "Person", name: "Carlos Eden Lingan Borja" },
         publisher: { "@id": `${SITE_URL}/#org` },
         mainEntityOfPage: canonicalUrl,
       },
